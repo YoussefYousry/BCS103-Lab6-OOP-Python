@@ -35,22 +35,23 @@ class Account:
             print("Invalid amount")
 
 
-employee = Employee("Hana", 25, 25000)
-print(employee.name)
-print(employee._salary)
-# print(employee.__age)  # AttributeError: __age is name-mangled
+e = Employee("Hana", 25, 25000)
+print(e.name)
+print(e._salary)
+# print(e.__age)  # AttributeError: 'Employee' object has no attribute '__age' (private, name-mangled)
 
-print(employee.get_name())
-print(employee.get_age())
-employee.set_age(30)
-print(employee.get_age())
+print(e.get_name())
+print(e.get_age())
+e.set_age(30)
+print(e.get_age())
 
-employee.set_salary(30000)
-print(employee._salary)
-employee.set_salary(-500)
-print(employee._salary)
+e.set_salary(30000)
+print(e._salary)
+e.set_salary(-500)
+print(e._salary)
 
-account = Account("Sara", 500)
-account.set_balance(-20)
-account.set_balance(750)
-print(account.owner, account.get_balance())
+a = Account("Sara", 500)
+a.set_balance(-20)
+a.set_balance(750)
+print(a.owner, a.get_balance())
+# print(a.__balance)  # AttributeError: __balance is private

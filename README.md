@@ -54,8 +54,8 @@ Run each file and compare with the expected output.
 brown
 brown
 <class '__main__.Box'>
-Mona 1001
-Omar 1002
+Tasneem 1001
+Mohamed 1002
 Dell 8
 Mona 18
 Omar 25
@@ -66,8 +66,8 @@ Giza
 ### `python exercise_2.py`
 
 ```text
-Hello, my name is Mona
-Hello, my name is Omar
+Hello, my name is Tasneem
+Hello, my name is Mohamed
 12
 14
 48

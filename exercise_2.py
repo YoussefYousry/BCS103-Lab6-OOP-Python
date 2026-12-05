@@ -36,8 +36,8 @@ class BankAccount:
             self.balance -= amount
 
 
-person1 = Person("Mona")
-person2 = Person("Omar")
+person1 = Person("Tasneem")
+person2 = Person("Mohamed")
 person1.greet()
 person2.greet()
 

@@ -62,8 +62,8 @@ DogWithStr.sound = "Bark"
 print(d1)
 
 
-# Corrections for the "Find the Errors" problems
-class StudentFixed:
+# Problem 4.1 (corrected): colon after the class name, self in __init__, self.name / self.grade
+class Student:
     def __init__(self, name, grade):
         self.name = name
         self.grade = grade
@@ -72,11 +72,12 @@ class StudentFixed:
         print(self.name, self.grade)
 
 
-student_fixed = StudentFixed("Mona", 90)
-student_fixed.show()
+s = Student("Mona", 90)
+s.show()
 
 
-class CarFixed:
+# Problem 4.2 (corrected): self.brand, pass the year, call describe(), no c1.color
+class Car:
     def __init__(self, brand, year):
         self.brand = brand
         self.year = year
@@ -84,9 +85,6 @@ class CarFixed:
     def describe(self):
         return self.brand + " " + str(self.year)
 
-    def __str__(self):
-        return self.describe()
 
-
-car_fixed = CarFixed("Ford", 2026)
-print(car_fixed.describe())
+c1 = Car("Ford", 2026)
+print(c1.describe())
