@@ -1,3 +1,60 @@
+# Problem 1.1: Attributes and Behaviour
+# Each class has 3 attributes (data) and 2 behaviours (methods)
+class Student:
+    def __init__(self, name, student_id, gpa):
+        self.name = name
+        self.student_id = student_id
+        self.gpa = gpa
+
+    def attend_class(self):
+        print(f"{self.name} is attending class.")
+
+    def take_exam(self):
+        print(f"{self.name} is taking an exam.")
+
+
+class Car:
+    def __init__(self, brand, model, color):
+        self.brand = brand
+        self.model = model
+        self.color = color
+
+    def start(self):
+        print(f"The {self.color} {self.brand} {self.model} has started.")
+
+    def brake(self):
+        print(f"The {self.brand} {self.model} is braking.")
+
+
+class Invoice:
+    def __init__(self, invoice_number, date, total_amount):
+        self.invoice_number = invoice_number
+        self.date = date
+        self.total_amount = total_amount
+
+    def add_item(self, price):
+        self.total_amount += price
+
+    def print_invoice(self):
+        print(f"Invoice {self.invoice_number} ({self.date}): {self.total_amount} EGP")
+
+
+student = Student("Tasneem", 1001, 3.7)
+student.attend_class()
+student.take_exam()
+
+my_car = Car("Toyota", "Corolla", "red")
+my_car.start()
+my_car.brake()
+
+invoice = Invoice("INV-001", "2026-12-13", 100)
+invoice.add_item(50)
+invoice.print_invoice()
+
+# Class vs object: Car is the class (the blueprint that says every car has a brand,
+# a model and a color), and my_car is an object (one real car built from that blueprint).
+
+
 # Problem 1.2: Creating a Class and Objects
 class Box:
     color = "brown"

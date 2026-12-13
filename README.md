@@ -31,7 +31,7 @@ Or download a single file from GitHub with the **Download raw file** button.
 
 | File | Lab section | Needs input? |
 |------|-------------|--------------|
-| `exercise_1.py` | Exercise 1 - Classes, objects, `__init__`, default values, adding properties | No |
+| `exercise_1.py` | Exercise 1 - Attributes and behaviour (Student, Car, Invoice), classes, objects, `__init__`, default values, adding properties | No |
 | `exercise_2.py` | Exercise 2 - Methods, `self`, return values, class vs instance properties | No |
 | `exercise_3.py` | Exercise 3 - Public / protected / private, getters, setters | No |
 | `exercise_4.py` | Exercise 4 - Tracing and corrected "find the errors" programs | No |
@@ -51,6 +51,11 @@ Run each file and compare with the expected output.
 ### `python exercise_1.py`
 
 ```text
+Tasneem is attending class.
+Tasneem is taking an exam.
+The red Toyota Corolla has started.
+The Toyota Corolla is braking.
+Invoice INV-001 (2026-12-13): 150 EGP
 brown
 brown
 <class '__main__.Box'>

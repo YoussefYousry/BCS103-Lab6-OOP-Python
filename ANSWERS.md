@@ -12,7 +12,9 @@ Answers to the questions that ask to explain, predict, or trace. All outputs bel
 | Car     | brand, model, color                | start(), brake()            |
 | Invoice | invoice_number, date, total_amount | add_item(), print_invoice() |
 
-**Class vs object:** `Car` is the class (the blueprint that says every car has a brand and a color), and `my_car = Car("Toyota", "red")` is an object (one real car built from that blueprint).
+**Class vs object:** `Car` is the class (the blueprint that says every car has a brand, a model and a color), and `my_car = Car("Toyota", "Corolla", "red")` is an object (one real car built from that blueprint).
+
+The same classes are written as runnable code at the top of `exercise_1.py`.
 
 ### Problem 1.2 - Creating a Class and Objects
 
