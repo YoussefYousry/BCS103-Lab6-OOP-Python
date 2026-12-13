@@ -1,8 +1,10 @@
+# Problems 3.1 - 3.4: Employee with public, protected and private members,
+# getters (3.2), a setter (3.3) and a setter with validation (3.4)
 class Employee:
     def __init__(self, name, age, salary):
-        self.name = name
-        self._salary = salary
-        self.__age = age
+        self.name = name          # public
+        self._salary = salary     # protected
+        self.__age = age          # private
 
     def get_name(self):
         return self.name
@@ -20,6 +22,28 @@ class Employee:
             print("Invalid salary")
 
 
+# Problem 3.1: Public, and Private
+e = Employee("Hana", 25, 25000)
+print(e.name)
+print(e._salary)
+# print(e.__age)  # AttributeError: 'Employee' object has no attribute '__age' (private, name-mangled)
+
+# Problem 3.2: Getters
+print(e.get_name())
+print(e.get_age())
+
+# Problem 3.3: Setters
+e.set_age(30)
+print(e.get_age())
+
+# Problem 3.4: A Setter with Validation
+e.set_salary(30000)
+print(e._salary)
+e.set_salary(-500)
+print(e._salary)
+
+
+# Problem 3.5: Predict the Output
 class Account:
     def __init__(self, owner, balance):
         self.owner = owner
@@ -34,21 +58,6 @@ class Account:
         else:
             print("Invalid amount")
 
-
-e = Employee("Hana", 25, 25000)
-print(e.name)
-print(e._salary)
-# print(e.__age)  # AttributeError: 'Employee' object has no attribute '__age' (private, name-mangled)
-
-print(e.get_name())
-print(e.get_age())
-e.set_age(30)
-print(e.get_age())
-
-e.set_salary(30000)
-print(e._salary)
-e.set_salary(-500)
-print(e._salary)
 
 a = Account("Sara", 500)
 a.set_balance(-20)

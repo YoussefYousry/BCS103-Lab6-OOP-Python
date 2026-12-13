@@ -1,3 +1,4 @@
+# Problem 4.3: Trace the Objects
 class Counter:
     def __init__(self, start=0):
         self.value = start
@@ -7,6 +8,15 @@ class Counter:
         return self.value
 
 
+a = Counter()
+b = Counter(10)
+a.add()
+a.add(5)
+b.add(2)
+print(a.value, b.value)
+
+
+# Problem 4.4: Predict the Output
 class Dog:
     sound = "Woof"
 
@@ -17,13 +27,6 @@ class Dog:
     def birthday(self):
         self.age += 1
 
-
-a = Counter()
-b = Counter(10)
-a.add()
-a.add(5)
-b.add(2)
-print(a.value, b.value)
 
 d1 = Dog("Buddy")
 d2 = Dog("Rex", 4)
